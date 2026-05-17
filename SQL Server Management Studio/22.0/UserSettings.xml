@@ -1,0 +1,183 @@
+<?xml version="1.0"?>
+<SqlStudio xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <SSMS>
+    <SSMSVersion>22.6.213.57328</SSMSVersion>
+    <UserDirectoryPath>C:\Users\aydua\OneDrive\ドキュメント</UserDirectoryPath>
+    <InitializedPolicyFolder>false</InitializedPolicyFolder>
+    <PromptBeforeDisconnectAll>false</PromptBeforeDisconnectAll>
+    <Forms>
+      <Element>
+        <Key>
+          <string>Microsoft.SqlServer.Management.SqlManagerUI.CreateLogin</string>
+        </Key>
+        <Value>
+          <FormPosition>
+            <Bounds>
+              <Location>
+                <X>480</X>
+                <Y>124</Y>
+              </Location>
+              <Size>
+                <Width>959</Width>
+                <Height>772</Height>
+              </Size>
+              <X>480</X>
+              <Y>124</Y>
+              <Width>959</Width>
+              <Height>772</Height>
+            </Bounds>
+            <Miximized>false</Miximized>
+          </FormPosition>
+        </Value>
+      </Element>
+      <Element>
+        <Key>
+          <string>Microsoft.SqlServer.Management.SqlManagerUI.AssemblyProperties</string>
+        </Key>
+        <Value>
+          <FormPosition>
+            <Bounds>
+              <Location>
+                <X>480</X>
+                <Y>124</Y>
+              </Location>
+              <Size>
+                <Width>959</Width>
+                <Height>772</Height>
+              </Size>
+              <X>480</X>
+              <Y>124</Y>
+              <Width>959</Width>
+              <Height>772</Height>
+            </Bounds>
+            <Miximized>false</Miximized>
+          </FormPosition>
+        </Value>
+      </Element>
+      <Element>
+        <Key>
+          <string>Microsoft.SqlServer.Management.SqlManagerUI.ProviderProperties</string>
+        </Key>
+        <Value>
+          <FormPosition>
+            <Bounds>
+              <Location>
+                <X>480</X>
+                <Y>124</Y>
+              </Location>
+              <Size>
+                <Width>959</Width>
+                <Height>772</Height>
+              </Size>
+              <X>480</X>
+              <Y>124</Y>
+              <Width>959</Width>
+              <Height>772</Height>
+            </Bounds>
+            <Miximized>false</Miximized>
+          </FormPosition>
+        </Value>
+      </Element>
+    </Forms>
+    <SqlStudioExplorer>
+      <DetailsPanelSize>-1</DetailsPanelSize>
+      <DetailsPanelSizes />
+      <Views />
+    </SqlStudioExplorer>
+    <SQLIaaS>
+      <ADAL>
+        <SubscriptionID />
+      </ADAL>
+    </SQLIaaS>
+    <Hadr>
+      <WaitProcessCompleteInMs>1000</WaitProcessCompleteInMs>
+      <CheckComputerAliveWaitTimeInMs>10000</CheckComputerAliveWaitTimeInMs>
+      <ConnectServerRetryTimes>5</ConnectServerRetryTimes>
+      <WMIConnectTimeoutInSeconds>30</WMIConnectTimeoutInSeconds>
+      <WMIOperationTimeoutInSeconds>25</WMIOperationTimeoutInSeconds>
+      <RemoteProcessStopTimeoutInSeconds>25</RemoteProcessStopTimeoutInSeconds>
+      <WMIRetryTimes>10</WMIRetryTimes>
+    </Hadr>
+    <BackupToUrl>
+      <DefaultAzureUriScheme>https</DefaultAzureUriScheme>
+    </BackupToUrl>
+    <Reports>
+      <SuppressWarning>false</SuppressWarning>
+      <SuppressDrillthroughWarning>false</SuppressDrillthroughWarning>
+      <CustomReportsPath>C:\Users\aydua\OneDrive\ドキュメント\SQL Server Management Studio\Custom Reports</CustomReportsPath>
+      <ReportMruSet />
+    </Reports>
+    <ConnectionOptions>
+      <LastServerType>00000000-0000-0000-0000-000000000000</LastServerType>
+      <LastAuthenticationMethod>0</LastAuthenticationMethod>
+      <ServerTypes />
+    </ConnectionOptions>
+    <DataClassification>
+      <IsMicrosoftInformationProtectionPolicyEnabled>false</IsMicrosoftInformationProtectionPolicyEnabled>
+    </DataClassification>
+    <AzureCredential>
+      <CertificateBasedAuthentication>
+        <UsedAzureSubscriptions />
+        <AzureCredentialsUserDirectoryPath>C:\Users\aydua\OneDrive\ドキュメント\SQL Server Management Studio\Azure Credentials</AzureCredentialsUserDirectoryPath>
+      </CertificateBasedAuthentication>
+    </AzureCredential>
+    <AzureCloud>
+      <Name>AzureCloud</Name>
+      <AdalLogLevel>None</AdalLogLevel>
+      <ActiveDirectoryServiceEndpointResourceId>https://management.core.windows.net/</ActiveDirectoryServiceEndpointResourceId>
+      <AdTenant />
+      <ManagementPortalUrl>https://portal.azure.com</ManagementPortalUrl>
+      <ServiceManagementUrl>https://management.core.windows.net/</ServiceManagementUrl>
+      <ResourceManagerUrl>https://management.azure.com/</ResourceManagerUrl>
+      <SqlDatabaseDnsSuffix>.database.windows.net</SqlDatabaseDnsSuffix>
+      <StorageEndpointSuffix>core.windows.net</StorageEndpointSuffix>
+      <ActiveDirectoryAuthority>https://login.microsoftonline.com/</ActiveDirectoryAuthority>
+      <AzureKeyVaultDnsSuffix>vault.azure.net</AzureKeyVaultDnsSuffix>
+      <AzureKeyVaultServiceEndpointResourceId>https://vault.azure.net</AzureKeyVaultServiceEndpointResourceId>
+      <AzureKeyVaultManagedHsmServiceEndpointResourceId>https://managedhsm.azure.net</AzureKeyVaultManagedHsmServiceEndpointResourceId>
+      <SqlDatabaseServicePrincipalName>https://database.windows.net/</SqlDatabaseServicePrincipalName>
+      <AzureDataFactoryPortalUrl>https://adf.azure.com/</AzureDataFactoryPortalUrl>
+      <UseWebAccountManager>true</UseWebAccountManager>
+      <UseSystemBrowser>true</UseSystemBrowser>
+      <SingleSignOn>false</SingleSignOn>
+    </AzureCloud>
+    <RegisteredServers />
+    <DataSourceConnectionFiles />
+    <TaskForms>
+      <Jobs>
+        <ColumnWidth />
+      </Jobs>
+      <ServerFileSystem>
+        <LastPath />
+      </ServerFileSystem>
+    </TaskForms>
+    <Templates>
+      <RecentTemplatesWindowHeight>0</RecentTemplatesWindowHeight>
+      <TemplateServerTypes />
+    </Templates>
+    <EditorContextSettings>
+      <LayoutChanged>true</LayoutChanged>
+      <SingleServerStatusBarColor>Khaki</SingleServerStatusBarColor>
+      <MultipleServerStatusBarColor>Pink</MultipleServerStatusBarColor>
+      <ShowServerInTabText>true</ShowServerInTabText>
+      <ShowDatabaseInTabText>true</ShowDatabaseInTabText>
+      <ShowLoginInTabText>true</ShowLoginInTabText>
+      <ShowFileNameInTabText>true</ShowFileNameInTabText>
+      <StatusBarPosition>Bottom</StatusBarPosition>
+      <StatusBarShowExecution>Elapsed</StatusBarShowExecution>
+      <ShowRowCountInStatusBar>true</ShowRowCountInStatusBar>
+      <ShowSelectedRowColInStatusBar>true</ShowSelectedRowColInStatusBar>
+      <ShowServerNameInStatusBar>true</ShowServerNameInStatusBar>
+      <ShowLoginInStatusBar>true</ShowLoginInStatusBar>
+      <ShowDatabaseInStatusBar>true</ShowDatabaseInStatusBar>
+      <IntellisensePreviewModeEnabled>true</IntellisensePreviewModeEnabled>
+    </EditorContextSettings>
+    <ActivityMonitorSettings>
+      <RefreshInterval>10000</RefreshInterval>
+      <GridSettings />
+    </ActivityMonitorSettings>
+    <ExtendedEvents>
+      <DefaultAzureUriScheme>https</DefaultAzureUriScheme>
+    </ExtendedEvents>
+  </SSMS>
+</SqlStudio>
